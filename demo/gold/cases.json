@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "provenance": "Original 8-vertex calibration pair extracted from Anthropic_1000_AutoConference_R1.ipynb (2026-12-05). Illustrative pair, not a full CHC counterexample or the 12-graph R3 holdout set.",
+  "vertices": [
+    "p",
+    "r1",
+    "r2",
+    "r3",
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "relays": [
+    "r1",
+    "r2",
+    "r3"
+  ],
+  "candidates": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "fixed_arcs": [
+    [
+      "r1",
+      "p"
+    ],
+    [
+      "r2",
+      "p"
+    ],
+    [
+      "r3",
+      "p"
+    ]
+  ],
+  "observed_summary": {
+    "per_named_relay_head_count": {
+      "r1": 2,
+      "r2": 2,
+      "r3": 2
+    },
+    "per_named_pair_common_head_count": {
+      "r1,r2": 1,
+      "r1,r3": 1,
+      "r2,r3": 1
+    },
+    "number_of_heads": 4
+  },
+  "cases": {
+    "A": {
+      "head_to_relay_arcs": [
+        [
+          "b",
+          "r1"
+        ],
+        [
+          "b",
+          "r2"
+        ],
+        [
+          "c",
+          "r1"
+        ],
+        [
+          "c",
+          "r3"
+        ],
+        [
+          "d",
+          "r2"
+        ],
+        [
+          "d",
+          "r3"
+        ]
+      ],
+      "expected_triple_intersection": 0,
+      "expected_added_triangle_counts_for_p_to_a_b_c_d": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "expected_safe_heads": [
+        "a"
+      ]
+    },
+    "B": {
+      "head_to_relay_arcs": [
+        [
+          "a",
+          "r1"
+        ],
+        [
+          "b",
+          "r2"
+        ],
+        [
+          "c",
+          "r3"
+        ],
+        [
+          "d",
+          "r1"
+        ],
+        [
+          "d",
+          "r2"
+        ],
+        [
+          "d",
+          "r3"
+        ]
+      ],
+      "expected_triple_intersection": 1,
+      "expected_added_triangle_counts_for_p_to_a_b_c_d": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "expected_safe_heads": []
+    }
+  }
+}
